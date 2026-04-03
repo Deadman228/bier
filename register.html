@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Регистрация | Форсаж</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+<!-- 🌌 BACKGROUND -->
+<div class="bg-glow"></div>
+
+<!-- 🔙 BACK -->
+<a href="index.html" class="back-btn">← На главную</a>
+
+<!-- 📝 REGISTER -->
+<div class="auth-container">
+
+  <div class="auth-card">
+
+    <h1>Создать аккаунт</h1>
+    <p class="subtitle">Доступ к аналитике и AI-прогнозам</p>
+
+    <form>
+
+      <!-- EMAIL -->
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="example@mail.ru">
+      </div>
+
+      <!-- PASSWORD -->
+      <div class="input-group">
+        <label>Пароль</label>
+        <input type="password" id="password" placeholder="Введите пароль">
+        
+        <!-- 🔥 Индикатор силы -->
+        <div class="password-strength">
+          <div class="bar" id="strength-bar"></div>
+        </div>
+        <small id="strength-text">Слабый пароль</small>
+      </div>
+
+      <!-- CONFIRM -->
+      <div class="input-group">
+        <label>Подтверждение пароля</label>
+        <input type="password" id="confirm" placeholder="Повторите пароль">
+        <small id="match-text"></small>
+      </div>
+
+      <!-- 🤖 CAPTCHA -->
+      <div class="captcha">
+        <input type="checkbox" id="robot">
+        <label for="robot">Я не робот</label>
+      </div>
+
+      <!-- 📄 AGREEMENT -->
+      <div class="agreement">
+        <input type="checkbox" id="agree">
+        <label for="agree">
+          Я принимаю условия использования
+        </label>
+      </div>
+
+      <button type="button" class="btn btn-primary full">
+        Зарегистрироваться
+      </button>
+
+    </form>
+
+    <!-- LINKS -->
+    <div class="auth-links">
+      <a href="login.html">Уже есть аккаунт?</a>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ⚙️ SCRIPT -->
+<script>
+const password = document.getElementById("password");
+const confirm = document.getElementById("confirm");
+const strengthBar = document.getElementById("strength-bar");
+const strengthText = document.getElementById("strength-text");
+const matchText = document.getElementById("match-text");
+
+// 🔥 Проверка силы пароля
+password.addEventListener("input", () => {
+  const val = password.value;
+  let strength = 0;
+
+  if (val.length > 5) strength++;
+  if (val.match(/[A-Z]/)) strength++;
+  if (val.match(/[0-9]/)) strength++;
+
+  if (strength === 1) {
+    strengthBar.style.width = "33%";
+    strengthBar.style.background = "red";
+    strengthText.textContent = "Слабый пароль";
+  } else if (strength === 2) {
+    strengthBar.style.width = "66%";
+    strengthBar.style.background = "orange";
+    strengthText.textContent = "Средний пароль";
+  } else if (strength === 3) {
+    strengthBar.style.width = "100%";
+    strengthBar.style.background = "green";
+    strengthText.textContent = "Надёжный пароль";
+  } else {
+    strengthBar.style.width = "0%";
+  }
+});
+
+// 🔥 Проверка совпадения
+confirm.addEventListener("input", () => {
+  if (confirm.value === password.value) {
+    matchText.textContent = "Пароли совпадают";
+    matchText.style.color = "lightgreen";
+  } else {
+    matchText.textContent = "Пароли не совпадают";
+    matchText.style.color = "red";
+  }
+});
+</script>
+
+</body>
+</html>

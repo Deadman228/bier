@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Администратор | Форсаж</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- 🔹 SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">⚡ Форсаж</div>
+
+    <nav>
+      <a href="#">Дашборд</a>
+      <a href="#">Пользователи</a>
+      <a href="#" class="active">Роли</a>
+      <a href="#">Контент</a>
+      <a href="#">Аналитика</a>
+      <a href="#">Настройки</a>
+    </nav>
+
+    <div class="user-box">
+      <p>👑 Администратор</p>
+      <span class="badge admin">Admin</span>
+    </div>
+  </aside>
+
+  <!-- 🔹 MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <div class="topbar">
+      <h1>Панель администратора</h1>
+      <button class="btn">Выйти</button>
+    </div>
+
+    <!-- 📊 SYSTEM STATS -->
+    <section class="grid">
+
+      <div class="card">
+        <h3>Всего пользователей</h3>
+        <p>1 248</p>
+      </div>
+
+      <div class="card">
+        <h3>Менеджеров</h3>
+        <p>12</p>
+      </div>
+
+      <div class="card">
+        <h3>Администраторов</h3>
+        <p>3</p>
+      </div>
+
+      <div class="card">
+        <h3>Доход</h3>
+        <p>₽ 2 450 000</p>
+      </div>
+
+    </section>
+
+    <!-- 👥 ROLE MANAGEMENT -->
+    <section class="card">
+      <h2>Управление ролями</h2>
+
+      <table class="users-table">
+        <thead>
+          <tr>
+            <th>Роль</th>
+            <th>Описание</th>
+            <th>Доступ</th>
+            <th>Действия</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Гость</td>
+            <td>Просмотр ограниченной информации</td>
+            <td>Минимальный</td>
+            <td><button class="btn small">Изменить</button></td>
+          </tr>
+
+          <tr>
+            <td>Пользователь</td>
+            <td>Базовый доступ</td>
+            <td>Средний</td>
+            <td><button class="btn small">Изменить</button></td>
+          </tr>
+
+          <tr>
+            <td>Подписка</td>
+            <td>Полный доступ к аналитике</td>
+            <td>Расширенный</td>
+            <td><button class="btn small">Изменить</button></td>
+          </tr>
+
+          <tr>
+            <td>Менеджер</td>
+            <td>Управление пользователями</td>
+            <td>Высокий</td>
+            <td><button class="btn small">Изменить</button></td>
+          </tr>
+
+          <tr>
+            <td>Администратор</td>
+            <td>Полный контроль системы</td>
+            <td>Максимальный</td>
+            <td><button class="btn small danger">Удалить</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 📰 CONTENT MANAGEMENT -->
+    <section class="card">
+      <h2>Управление контентом</h2>
+
+      <div class="actions">
+        <button class="btn btn-primary">Добавить новость</button>
+        <button class="btn">Редактировать аналитику</button>
+        <button class="btn">Обновить прогноз AI</button>
+      </div>
+    </section>
+
+    <!-- ⚙️ SYSTEM CONTROL -->
+    <section class="card">
+      <h2>Система</h2>
+
+      <div class="system-grid">
+        <div class="system-item">🟢 Сервер: онлайн</div>
+        <div class="system-item">📡 API: активно</div>
+        <div class="system-item">🤖 AI: работает</div>
+        <div class="system-item">🔒 Безопасность: норм</div>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+</body>
+</html>

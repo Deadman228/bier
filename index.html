@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Форсаж | Аналитика битума</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay"></div>
+
+<!-- BACKGROUND -->
+<div class="background">
+  <div class="bg-gradient"></div>
+  <div class="blob blue"></div>
+  <div class="blob purple"></div>
+  <div class="blob green"></div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+
+    <div class="logo">⚡ Форсаж</div>
+
+    <nav class="nav" id="nav">
+      <a href="#" class="active">Главная</a>
+      <a href="#">Аналитика</a>
+      <a href="#">Прогнозы</a>
+      <a href="#">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="login.html" class="btn desktop-only">Вход</a>
+      <a href="register.html" class="btn btn-primary desktop-only">Регистрация</a>
+
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="section hero">
+  <div class="container center">
+    <h1>Аналитика рынка битума</h1>
+    <p class="subtitle">
+      Прогноз цен, аналитика и данные по РФ
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn btn-primary">Начать</button>
+      <button class="btn">Демо</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="section">
+  <div class="container">
+    <h2>Цена битума</h2>
+
+    <div class="cards-3">
+      <div class="card">
+        <p class="label">Сегодня</p>
+        <p class="price-value">₽ 32 500</p>
+        <p class="price-change up">+2.3%</p>
+      </div>
+
+      <div class="card">
+        <p class="label">Вчера</p>
+        <p class="value">₽ 31 800</p>
+      </div>
+
+      <div class="card">
+        <p class="label">Неделя</p>
+        <p class="value">₽ 30 900</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI -->
+<section class="section bg">
+  <div class="container">
+    <h2>AI прогноз</h2>
+
+    <div class="cards-3">
+      <div class="card"><p>📈 Рост</p><strong>72%</strong></div>
+      <div class="card"><p>📉 Падение</p><strong>18%</strong></div>
+      <div class="card"><p>➖ Стабильность</p><strong>10%</strong></div>
+    </div>
+
+    <div class="text-block">
+      Ожидается рост цен в ближайшие 14 дней.
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section class="section">
+  <div class="container">
+    <h2>Сигналы рынка</h2>
+
+    <div class="cards-4">
+      <div class="card">🔥 Рост спроса</div>
+      <div class="card">🚚 Логистика</div>
+      <div class="card">🛢 Нефть ↑</div>
+      <div class="card">📊 Волатильность</div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="section">
+  <div class="container">
+    <h2>Новости рынка</h2>
+
+    <div class="cards-3">
+
+      <div class="card news-card" data-id="1">
+        <p class="tag">Нефть</p>
+        <h3>Рост цен на нефть</h3>
+        <p>Влияние на рынок усиливается</p>
+        <button class="read-more">Читать далее</button>
+      </div>
+
+      <div class="card news-card" data-id="2">
+        <p class="tag">Сезон</p>
+        <h3>Старт дорожных работ</h3>
+        <p>Спрос увеличивается</p>
+        <button class="read-more">Читать далее</button>
+      </div>
+
+      <div class="card news-card" data-id="3">
+        <p class="tag">Логистика</p>
+        <h3>Проблемы поставок</h3>
+        <p>Есть задержки</p>
+        <button class="read-more">Читать далее</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CHART -->
+<section class="section">
+  <div class="container">
+    <h2>Динамика цены</h2>
+
+    <div class="chart-box">
+      <canvas id="bitumenChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ANALYTICS -->
+<section class="section analytics">
+  <div class="container">
+    <h2>Аналитика</h2>
+
+    <div class="card">
+      Рынок демонстрирует устойчивый рост за счет инфраструктурных проектов.
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section center">
+  <div class="container">
+    <h2>Начать работу</h2>
+    <p>Получите доступ к аналитике</p>
+    <a href="register.html" class="btn btn-primary">Создать аккаунт</a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Форсаж</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<!-- MAIN JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>

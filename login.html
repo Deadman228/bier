@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Вход | Форсаж</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+<div class="auth-container">
+
+  <div class="auth-card">
+
+    <h1>Вход в систему</h1>
+    <p class="subtitle">Выберите роль и войдите</p>
+
+    <!-- EMAIL -->
+    <input type="email" placeholder="Email" class="input">
+
+    <!-- PASSWORD -->
+    <input type="password" placeholder="Пароль" class="input">
+
+    <!-- ROLE -->
+    <div class="role-select">
+      <label>Выберите роль:</label>
+
+      <select id="role">
+        <option value="user">👤 Пользователь</option>
+        <option value="premium">💎 С подпиской</option>
+        <option value="manager">🧑‍💼 Менеджер</option>
+        <option value="admin">👑 Администратор</option>
+      </select>
+    </div>
+
+    <!-- BUTTON -->
+    <button class="btn btn-primary full" id="loginBtn">
+      Войти
+    </button>
+
+    <p class="auth-footer">
+      Нет аккаунта? <a href="register.html">Регистрация</a>
+    </p>
+
+  </div>
+
+</div>
+
+<script src="js/login.js"></script>
+
+</body>
+</html>
